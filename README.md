@@ -202,7 +202,7 @@ If you are currently using ioBroker JavaScript scripts for InfluxDB logging, you
 ## License
 MIT License
 
-Copyright (c) 2026 Simon Prosen <simon@prosen.dev>
+Copyright (c) 2026-2027 Simon Prosen <simon@prosen.dev>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
